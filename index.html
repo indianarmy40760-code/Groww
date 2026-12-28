@@ -419,4 +419,236 @@
         <path d="M50 8L85 22V48C85 70 69 86 50 93C31 86 15 70 15 48V22L50 8Z" stroke="#22c55e" stroke-width="5" fill="#0d1612"/>
         <rect x="30" y="48" width="8" height="20" fill="#ffffff" rx="1"/>
         <line x1="34" y1="40" x2="34" y2="74" stroke="#ffffff" stroke-width="2.5"/>
-        <rect x="46" y="3
+        <rect x="46" y="38" width="8" height="24" fill="#ffffff" rx="1"/>
+        <line x1="50" y1="30" x2="50" y2="70" stroke="#ffffff" stroke-width="2.5"/>
+        <rect x="62" y="32" width="8" height="26" fill="#ffffff" rx="1"/>
+        <line x1="66" y1="24" x2="66" y2="66" stroke="#ffffff" stroke-width="2.5"/>
+        <path d="M26 38C36 28 48 24 62 20" stroke="#22c55e" stroke-width="5" stroke-linecap="round"/>
+        <path d="M54 14L65 19L59 30" fill="#22c55e"/>
+      </svg>
+      <div class="brand-text">
+        <span class="top">GROW UP</span>
+        <span class="bottom">AND MORE</span>
+      </div>
+    </a>
+
+    <button class="btn-register" id="openModalBtn">Register Now</button>
+  </header>
+
+  <!-- Live Market Ticker -->
+  <div class="ticker-wrap">
+    <div class="ticker">
+      <span class="ticker-item">NIFTY 50 <span class="up">▲ +0.74%</span></span>
+      <span class="ticker-item">BANKNIFTY <span class="up">▲ +0.52%</span></span>
+      <span class="ticker-item">FINNIFTY <span class="down">▼ -0.18%</span></span>
+      <span class="ticker-item">PCR RATIO <span class="up">1.14 (Bullish)</span></span>
+      <span class="ticker-item">INDIA VIX <span class="down">▼ 12.8</span></span>
+      <span class="ticker-item">NIFTY 50 <span class="up">▲ +0.74%</span></span>
+      <span class="ticker-item">BANKNIFTY <span class="up">▲ +0.52%</span></span>
+      <span class="ticker-item">FINNIFTY <span class="down">▼ -0.18%</span></span>
+      <span class="ticker-item">PCR RATIO <span class="up">1.14 (Bullish)</span></span>
+      <span class="ticker-item">INDIA VIX <span class="down">▼ 12.8</span></span>
+    </div>
+  </div>
+
+  <!-- Hero / Broad Introduction -->
+  <section class="hero">
+    <div class="badge">Live Option Chain Analytics</div>
+    <h1>Smart Option Chain Trading Analytics Built on Trust</h1>
+    <p>
+      Welcome to <strong>Grow Up And More</strong>. We specialize in deep financial stock market and
+      option chain analytics designed to decode Open Interest (OI), Call/Put build-ups, and key market
+      reversal zones. Our dedicated analysts work with transparency and discipline to help traders
+      recover from past losses, manage risk properly, and capture high-probability setups.
+    </p>
+
+    <div class="disclaimer">
+      <strong>Important Transparency Notice:</strong> We are <strong>NOT SEBI registered</strong>.
+      All analytics, option chain readings, and market insights shared by Grow Up And More are strictly
+      for educational and analytical purposes. Please manage your own risk before trading in the markets.
+    </div>
+  </section>
+
+  <!-- Why Choose Us -->
+  <section>
+    <h2 class="section-title">What We Do</h2>
+    <p class="section-sub">
+      Combining real-time option chain data with experienced market analysts to give you clarity before every trade.
+    </p>
+    <div class="grid">
+      <div class="card">
+        <h3>Option Chain Decoding</h3>
+        <p>Track live Call OI, Put OI, Change in OI, and Implied Volatility shifts across key strikes.</p>
+      </div>
+      <div class="card">
+        <h3>Loss Recovery & Risk Focus</h3>
+        <p>Structured risk-management guidance focused on protecting capital and rebuilding consistency step by step.</p>
+      </div>
+      <div class="card">
+        <h3>Dedicated Market Analysts</h3>
+        <p>Our analysts filter out market noise so you focus only on high-conviction price action and OI levels.</p>
+      </div>
+      <div class="card">
+        <h3>Built on Trust</h3>
+        <p>Clear communication, honest performance expectations, and upfront disclosure of our non-SEBI status.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Interactive Option Chain Preview -->
+  <section>
+    <h2 class="section-title">Option Chain Snapshot (Sample)</h2>
+    <p class="section-sub">
+      Illustrative live-style layout showing how our analysts monitor Open Interest concentration.
+    </p>
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th>Call OI</th>
+            <th>Call Chg OI</th>
+            <th>Strike Price</th>
+            <th>Put Chg OI</th>
+            <th>Put OI</th>
+            <th>Bias</th>
+          </tr>
+        </thead>
+        <tbody id="oi-body"></tbody>
+      </table>
+    </div>
+  </section>
+
+  <!-- Registration Modal -->
+  <div class="modal-overlay" id="registerModal">
+    <div class="modal">
+      <div class="modal-header">
+        <h2>Client Registration</h2>
+        <button class="close-btn" id="closeModalBtn">&times;</button>
+      </div>
+      <form id="registerForm">
+        <div class="form-group">
+          <label for="fullName">Full Name</label>
+          <input type="text" id="fullName" placeholder="Enter your full name" required />
+        </div>
+        <div class="form-group">
+          <label for="phone">Phone / WhatsApp Number</label>
+          <input type="tel" id="phone" placeholder="10-digit mobile number" required />
+        </div>
+        <div class="form-group">
+          <label for="email">Email Address</label>
+          <input type="email" id="email" placeholder="you@example.com" required />
+        </div>
+        <div class="form-group">
+          <label for="experience">Trading Experience</label>
+          <select id="experience">
+            <option value="Beginner">Beginner (Learning Basics)</option>
+            <option value="Intermediate">Intermediate (6+ Months)</option>
+            <option value="Experienced">Experienced Options Trader</option>
+          </select>
+        </div>
+        <button type="submit" class="submit-btn">Submit Details</button>
+        <div class="form-msg" id="formMsg"></div>
+      </form>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer>
+    website made by growupandmore
+  </footer>
+
+  <script>
+    // Animated particle grid background
+    const canvas = document.getElementById('bg-canvas');
+    const ctx = canvas.getContext('2d');
+    let width, height, particles;
+
+    function initCanvas() {
+      width = canvas.width = window.innerWidth;
+      height = canvas.height = window.innerHeight;
+      particles = Array.from({ length: 45 }, () => ({
+        x: Math.random() * width,
+        y: Math.random() * height,
+        vx: (Math.random() - 0.5) * 0.4,
+        vy: (Math.random() - 0.5) * 0.4,
+        r: Math.random() * 2 + 1
+      }));
+    }
+
+    function draw() {
+      ctx.clearRect(0, 0, width, height);
+      ctx.fillStyle = '#22c55e';
+      particles.forEach((p, i) => {
+        p.x += p.vx;
+        p.y += p.vy;
+        if (p.x < 0 || p.x > width) p.vx *= -1;
+        if (p.y < 0 || p.y > height) p.vy *= -1;
+        ctx.beginPath();
+        ctx.arc(p.x, p.y, p.r, 0, Math.PI * 2);
+        ctx.fill();
+
+        for (let j = i + 1; j < particles.length; j++) {
+          const p2 = particles[j];
+          const dist = Math.hypot(p.x - p2.x, p.y - p2.y);
+          if (dist < 120) {
+            ctx.strokeStyle = `rgba(34, 197, 94, ${0.15 * (1 - dist / 120)})`;
+            ctx.lineWidth = 1;
+            ctx.beginPath();
+            ctx.moveTo(p.x, p.y);
+            ctx.lineTo(p2.x, p2.y);
+            ctx.stroke();
+          }
+        }
+      });
+      requestAnimationFrame(draw);
+    }
+
+    window.addEventListener('resize', initCanvas);
+    initCanvas();
+    draw();
+
+    // Sample Option Chain Data
+    const sampleRows = [
+      { strike: 24400, callOI: '18.2L', callChg: '+1.4L', putChg: '+6.8L', putOI: '52.1L', bias: 'Strong Support' },
+      { strike: 24500, callOI: '26.5L', callChg: '+2.1L', putChg: '+8.4L', putOI: '61.7L', bias: 'Bullish Zone' },
+      { strike: 24600, callOI: '41.0L', callChg: '+4.9L', putChg: '+3.2L', putOI: '39.4L', bias: 'Neutral / Pivot' },
+      { strike: 24700, callOI: '58.3L', callChg: '+9.2L', putChg: '+1.1L', putOI: '22.8L', bias: 'Resistance' },
+      { strike: 24800, callOI: '69.7L', callChg: '+7.5L', putChg: '-0.8L', putOI: '14.3L', bias: 'Heavy Resistance' }
+    ];
+
+    const oiBody = document.getElementById('oi-body');
+    sampleRows.forEach(row => {
+      const tr = document.createElement('tr');
+      tr.innerHTML = `
+        <td class="call-val">${row.callOI}</td>
+        <td class="call-val">${row.callChg}</td>
+        <td class="strike">${row.strike}</td>
+        <td class="put-val">${row.putChg}</td>
+        <td class="put-val">${row.putOI}</td>
+        <td>${row.bias}</td>
+      `;
+      oiBody.appendChild(tr);
+    });
+
+    // Modal Logic
+    const modal = document.getElementById('registerModal');
+    const openBtn = document.getElementById('openModalBtn');
+    const closeBtn = document.getElementById('closeModalBtn');
+    const form = document.getElementById('registerForm');
+    const formMsg = document.getElementById('formMsg');
+
+    openBtn.addEventListener('click', () => modal.classList.add('active'));
+    closeBtn.addEventListener('click', () => modal.classList.remove('active'));
+    modal.addEventListener('click', (e) => {
+      if (e.target === modal) modal.classList.remove('active');
+    });
+
+    form.addEventListener('submit', (e) => {
+      e.preventDefault();
+      const name = document.getElementById('fullName').value.trim();
+      formMsg.textContent = `Thank you, ${name}! Your details have been recorded locally.`;
+      form.reset();
+    });
+  </script>
+</body>
+</html>
